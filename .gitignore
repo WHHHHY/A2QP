@@ -1,0 +1,16 @@
+# Training outputs and local experiment artifacts
+nnUNet_results/
+**/fold_*/
+**/validation/
+**/checkpoint*.pth
+**/progress*.png
+**/training_log_*.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
